@@ -1,0 +1,8 @@
+stages:
+  preprocess:
+    cmd: python src/data_preprocessing.py
+    deps:
+    - data/raw/housing.csv
+    - src/data_preprocessing.py
+    outs:
+    - data/processed/housing_preprocessed1.csv
